@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#411420">
+  <title>HILALIA | The Fragrance House</title>
+  <link rel="icon" href="assets/symbol.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Hilalia home"><span class="brand-logo"></span></a>
+    <nav id="navigation" aria-label="Main navigation">
+      <a href="#collection">Collection</a><a href="#story">Our house</a><a href="#experience">The experience</a>
+    </nav>
+    <div class="header-actions">
+      <button id="saved-button" class="saved-button" aria-label="Open saved scents">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 3.5h12v17l-6-4-6 4z"/></svg>
+        <span>Saved</span><b id="saved-count">0</b>
+      </button>
+      <button id="menu-button" class="menu-button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+  <main id="home">
+    <section class="hero" aria-label="Hilalia introduction">
+      <div class="hero-copy">
+        <div class="hero-orbit" aria-hidden="true"></div>
+        <div class="hero-content enter" id="hero-content">
+          <div class="kicker"><span class="line"></span> THE FRAGRANCE HOUSE</div>
+          <h1 id="hero-title">The essence<br>of the Moon.</h1>
+          <p id="hero-description">A world of refined fragrances, inspired by moonlit elegance and the art of self-expression.</p>
+          <a class="pill" id="hero-link" href="#collection">Discover the collection <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img id="hero-image" class="enter" src="assets/fragrance.jpg" alt="Hilalia fragrance bottle in a dark studio setting">
+        <div class="visual-caption"><span>HILALIA / STUDIO</span><span id="slide-label">01 — FRAGRANCE</span></div>
+      </div>
+      <div class="slide-controls" aria-label="Hero slides">
+        <button id="prev-slide" aria-label="Previous slide">←</button>
+        <span id="slide-index">01 / 03</span>
+        <button id="next-slide" aria-label="Next slide">→</button>
+        <button id="pause-slide" class="pause" aria-label="Pause slideshow">Ⅱ</button>
+      </div>
+    </section>
+    <div class="brand-strip" aria-label="Hilalia brand values">
+      <span>Elegance</span><i>✦</i><span>Craftsmanship</span><i>✦</i><span>Individuality</span><i>✦</i><span>HILALIA</span>
+    </div>
+    <section class="collection section" id="collection">
+      <div class="section-top reveal">
+        <div><div class="kicker dark"><span class="line"></span> THE COLLECTION</div><h2>Explore the scents.</h2></div>
+        <p>Discover three fragrance studies inspired by the quiet beauty of the night.</p>
+      </div>
+      <div class="scent-grid" id="scent-grid"></div>
+    </section>
+    <section class="story" id="story">
+      <div class="story-image"><img src="assets/packaging.jpg" alt="Hilalia maroon fragrance boxes arranged in a studio"></div>
+      <div class="story-copy reveal">
+        <div class="kicker"><span class="line"></span> OUR HOUSE</div>
+        <h2>Luxury with<br>an identity.</h2>
+        <p>Hilalia is a fragrance house guided by elegance, quality and creativity. Its distinctive crescent reflects a vision of timeless scents and personal expression.</p>
+        <a class="pill" href="#experience">Explore the experience <span>↗</span></a>
+      </div>
+    </section>
+    <section class="experience section reveal" id="experience">
+      <div><div class="kicker dark"><span class="line"></span> THE EXPERIENCE</div><h2>Find your signature.</h2><p>Explore a fragrance study that suits your mood.</p></div>
+      <button class="pill dark-pill" id="finder-button">Start scent finder <span>↗</span></button>
+    </section>
+  </main>
+  <footer>
+    <a class="brand footer-brand" href="#home" aria-label="Hilalia home"><span class="brand-logo"></span></a>
+    <p>The essence of the Moon.</p><a href="#home">Back to top ↑</a>
+  </footer>
+  <dialog id="detail-dialog"><button class="close" aria-label="Close dialog">×</button><div id="dialog-content"></div></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
